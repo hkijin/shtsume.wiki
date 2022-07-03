@@ -1,2 +1,3 @@
-shtsumeは詰将棋を解くプログラムです。  
+# shtsume wiki
+shtsumeはUSIプロトコルに準拠した詰将棋解答エンジンです。  
 
