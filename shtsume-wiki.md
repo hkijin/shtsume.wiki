@@ -1,3 +1,3 @@
-shtsumeはUSIプロトコルに準拠した詰将棋解答エンジンです。 
+shtsume(**sh***ell* **tsume***shogi solver*)はUSIプロトコルに準拠した詰将棋解答エンジンです。 
 * [詰将棋のルール](https://github.com/hkijin/shtsume/wiki/詰将棋のルール) 
 
