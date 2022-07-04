@@ -1,3 +1,4 @@
 # shtsume wiki
-shtsumeはUSIプロトコルに準拠した詰将棋解答エンジンです。  
+shtsumeはUSIプロトコルに準拠した詰将棋解答エンジンです。 
+ 
 
