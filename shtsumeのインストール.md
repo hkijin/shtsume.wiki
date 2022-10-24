@@ -23,4 +23,6 @@ minGW w64がインストールされた環境
   
 **Windows**  
 [msys2](https://www.msys2.org)
-などのサイトよりmingw w64をインストールします。   
+などのサイトよりmingw w64をインストールします。  
+環境変数pathに（mingw w64のインストールフォルダ)¥binを追加しておきます。  
+適当なフォルダに**shtsume**および**shtsume_ja.txt**をコピーしてください。     
