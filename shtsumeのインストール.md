@@ -11,4 +11,8 @@ macOS Monterey
 
 **Windows**  
 Windows10  
-minGW w64がインストールされた環境  
+minGW w64がインストールされた環境
+
+## ダウンロード
+バイナリは以下のリンクよりダウンロードしてください。   
+[shtsume_release](https://github.com/hkijin/shtsume/releases) 
