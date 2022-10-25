@@ -4,3 +4,4 @@ shtsume(**sh***ell* **tsume***shogi solver*)は
 * [詰将棋のルール](https://github.com/hkijin/shtsume/wiki/詰将棋のルール) 
 * [shtsumeのインストール](https://github.com/hkijin/shtsume/wiki/詰探索について)   
 
+
