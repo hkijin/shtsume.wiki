@@ -1,4 +1,4 @@
-# shtsumeの利用法【USI編】
+## shtsumeの利用法【USI編】
 shtsumeはUSIプロトコルに対応しており、詰将棋解図エンジンとして利用可能です。  
 ここでは
 [将棋所Mac](http://shogidokoro.starfree.jp/mac/index.html)
