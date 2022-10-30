@@ -1,4 +1,4 @@
-# shtsumeのwiki
+# shtsume_wiki
 shtsume(**sh***ell* **tsume***shogi solver*)はコマンドライン(shell)上で使用することができ、   
 またUSIプロトコルに準拠した詰将棋解答エンジンです。 
   
