@@ -5,6 +5,7 @@ shtsume(**sh***ell* **tsume***shogi solver*)はコマンドライン(shell)上�
 * [詰将棋のルール](https://github.com/hkijin/shtsume/wiki/詰将棋のルール) 
 * [インストール](https://github.com/hkijin/shtsume/wiki/インストール)   
 * [利用法【USI編】](https://github.com/hkijin/shtsume/wiki/利用法【USI編】)  
+* [局面判定]()
 * [利用法【コマンドライン編】](https://github.com/hkijin/shtsume/wiki/利用法【コマンドライン編】)  
 * [探索レベルと詰手順](https://github.com/hkijin/shtsume/wiki/探索レベルと詰手順)  
 * [探索レポート](https://github.com/hkijin/shtsume/wiki/探索レポート)  
