@@ -4,7 +4,7 @@ shtsume(**sh***ell* **tsume***shogi solver*)はコマンドライン(shell)上�
 
 * [shtsumeの特徴](https://github.com/hkijin/shtsume/wiki/shitsumeの特徴)  
 * [詰将棋のルール](https://github.com/hkijin/shtsume/wiki/詰将棋のルール) 
-* [無駄合判定]()
+* [無駄合判定](https://github.com/hkijin/shtsume/wiki/無駄合判定)  
 * [インストール](https://github.com/hkijin/shtsume/wiki/インストール)   
 * [利用法【USI編】](https://github.com/hkijin/shtsume/wiki/利用法【USI編】)  
 * [利用法【コマンドライン編】](https://github.com/hkijin/shtsume/wiki/利用法【コマンドライン編】)  
