@@ -2,7 +2,7 @@
 shtsume(**sh***ell* **tsume***shogi solver*)はコマンドライン(shell)上で使用することができ、   
 またUSIプロトコルに準拠した詰将棋解答エンジンです。 
 
-* [shtsumeの特徴](https://github.com/hkijin/shtsume/wiki/shitsumeの特徴)  
+* [shtsumeの特徴](https://github.com/hkijin/shtsume/wiki/shtsumeの特徴)  
 * [詰将棋のルール](https://github.com/hkijin/shtsume/wiki/詰将棋のルール) 
 * [無駄合判定](https://github.com/hkijin/shtsume/wiki/無駄合判定)  
 * [インストール](https://github.com/hkijin/shtsume/wiki/インストール)   
