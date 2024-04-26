@@ -12,7 +12,7 @@ shtsumeはUSIプロトコルに対応しており、詰将棋解図エンジン�
 ## エンジンの設定
 エンジン設定では以下の項目が表示されます。 
 
-![dialog2](https://github.com/hkijin/shtsume/assets/99144736/a1291e14-bf09-4588-a132-439c4f6da918) 
+<img width="753" alt="dialog3" src="https://github.com/hkijin/shtsume/assets/99144736/226f955e-d6d0-490b-badb-6a8e041613a1"> 
   
 **相手の手番中に先読み(USI_Ponder)**  
 チェック有無は動作に影響ありません。 
