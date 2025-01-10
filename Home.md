@@ -11,4 +11,4 @@ shtsume(**sh***ell* **tsume***shogi solver*)はコマンドライン(shell)上�
 * [探索レポート](https://github.com/hkijin/shtsume/wiki/探索レポート) 
 * [局面判定](https://github.com/hkijin/shtsume/wiki/局面判定)   
 * [無駄合判定](https://github.com/hkijin/shtsume/wiki/無駄合判定)   
-* [利用上の注意点](https://github.com/hkijin/shtsume/wiki/利用上の注意点)  
+* [使用上の注意点](https://github.com/hkijin/shtsume/wiki/使用上の注意点)  
