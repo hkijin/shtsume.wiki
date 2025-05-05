@@ -1,7 +1,7 @@
 
 shtsumeはUSIプロトコルに対応しており、詰将棋解図エンジンとして利用可能です。  
 ここでは
-[将棋所Mac](http://shogidokoro.starfree.jp/mac/index.html)
+[将棋所Mac](https://shogidokoro2.stars.ne.jp/mac/index.html)
 を利用した例について説明します。　　
   
 ## エンジンとして登録
